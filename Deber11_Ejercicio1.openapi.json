@@ -1,0 +1,186 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "Módulo predeterminado",
+    "description": "",
+    "version": "1.0.0"
+  },
+  "tags": [
+    {
+      "name": "Deber11_Eje1"
+    }
+  ],
+  "paths": {
+    "/libros": {
+      "post": {
+        "summary": "PostAgregarLibros",
+        "deprecated": false,
+        "description": "",
+        "tags": [
+          "Deber11_Eje1"
+        ],
+        "parameters": [],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {}
+              },
+              "example": {
+                "id": 100,
+                "isbn": "L001",
+                "titulo": "El principito",
+                "autor": "Daniel Diaz",
+                "anioPublicacion": "2003",
+                "disponible": true
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {}
+                },
+                "example": {
+                  "id": 100,
+                  "isbn": "L001",
+                  "titulo": "El principito",
+                  "autor": "Daniel Diaz",
+                  "anioPublicacion": "2003",
+                  "disponible": true
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      },
+      "get": {
+        "summary": "GetElistar",
+        "deprecated": false,
+        "description": "",
+        "tags": [
+          "Deber11_Eje1"
+        ],
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {}
+                },
+                "example": [
+                  {
+                    "id": 100,
+                    "isbn": "L001",
+                    "titulo": "El principito",
+                    "autor": "Daniel Diaz",
+                    "anioPublicacion": "2003",
+                    "disponible": true
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/libros/100": {
+      "get": {
+        "summary": "GetID",
+        "deprecated": false,
+        "description": "",
+        "tags": [
+          "Deber11_Eje1"
+        ],
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {}
+                },
+                "example": {
+                  "id": 100,
+                  "isbn": "L001",
+                  "titulo": "El principito",
+                  "autor": "Daniel Diaz",
+                  "anioPublicacion": "2003",
+                  "disponible": true
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/libros/buscar": {
+      "get": {
+        "summary": "GetBusquedaEspecifica",
+        "deprecated": false,
+        "description": "",
+        "tags": [
+          "Deber11_Eje1"
+        ],
+        "parameters": [
+          {
+            "name": "autor",
+            "in": "query",
+            "description": "",
+            "required": false,
+            "example": "Daniel Diaz",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {}
+                },
+                "example": [
+                  {
+                    "id": 100,
+                    "isbn": "L001",
+                    "titulo": "El principito",
+                    "autor": "Daniel Diaz",
+                    "anioPublicacion": "2003",
+                    "disponible": true
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    }
+  },
+  "components": {
+    "schemas": {},
+    "responses": {},
+    "securitySchemes": {}
+  },
+  "servers": [],
+  "security": []
+}
